@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mishal | Software Engineer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Custom cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-brand">
+            <span class="brand-symbol">&lt;/&gt;</span>
+            <span class="brand-name">Mishal</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#expertise" class="nav-link">Expertise</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <button class="nav-toggle" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                <span>Available for opportunities</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line">Crafting</span>
+                <span class="title-line highlight">Digital Experiences</span>
+                <span class="title-line">That Matter</span>
+            </h1>
+            <p class="hero-subtitle">
+                Software Engineer with multiple years of experience building scalable,
+                high-performance applications that solve real-world problems.
+            </p>
+            <div class="hero-actions">
+                <a href="#projects" class="btn btn-primary">
+                    <span>View My Work</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#contact" class="btn btn-secondary">
+                    <span>Let's Talk</span>
+                    <i class="fas fa-paper-plane"></i>
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="5">0</span>
+                    <span class="stat-label">Years Experience</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="30">0</span>
+                    <span class="stat-suffix">+</span>
+                    <span class="stat-label">Projects Delivered</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="99">0</span>
+                    <span class="stat-suffix">%</span>
+                    <span class="stat-label">Client Satisfaction</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span class="scroll-text">Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">About Me</span>
+                <h2 class="section-title">Engineering <span class="gradient-text">Excellence</span></h2>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-frame">
+                        <div class="image-placeholder">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="image-decoration"></div>
+                        <div class="experience-badge">
+                            <span class="exp-number">5+</span>
+                            <span class="exp-text">Years of<br>Experience</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3 class="about-heading">Turning Complex Problems Into Elegant Solutions</h3>
+                    <p class="about-description">
+                        I am a passionate software engineer with years of hands-on experience designing,
+                        developing, and deploying robust applications. My journey spans across building
+                        AI-powered chatbots, scalable backends, and intuitive user interfaces.
+                    </p>
+                    <p class="about-description">
+                        I believe in writing clean, maintainable code and staying at the forefront of
+                        technology. Whether it is architecting a microservices ecosystem or crafting
+                        pixel-perfect frontends, I bring the same dedication to excellence.
+                    </p>
+                    <div class="about-values">
+                        <div class="value-item">
+                            <div class="value-icon"><i class="fas fa-lightbulb"></i></div>
+                            <span>Innovation</span>
+                        </div>
+                        <div class="value-item">
+                            <div class="value-icon"><i class="fas fa-shield-alt"></i></div>
+                            <span>Quality</span>
+                        </div>
+                        <div class="value-item">
+                            <div class="value-icon"><i class="fas fa-users"></i></div>
+                            <span>Collaboration</span>
+                        </div>
+                        <div class="value-item">
+                            <div class="value-icon"><i class="fas fa-rocket"></i></div>
+                            <span>Performance</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expertise Section -->
+    <section id="expertise" class="expertise section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Skills & Technologies</span>
+                <h2 class="section-title">Technical <span class="gradient-text">Expertise</span></h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <div class="skill-icon"><i class="fas fa-code"></i></div>
+                        <h3>Backend Development</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-bar" data-skill="Python" data-level="95">
+                            <div class="skill-info"><span>Python</span><span class="skill-percent">95%</span></div>
+                            <div class="skill-progress"><div class="skill-fill"></div></div>
+                        </div>
+                        <div class="skill-bar" data-skill="FastAPI" data-level="90">
+                            <div class="skill-info"><span>FastAPI</span><span class="skill-percent">90%</span></div>
+                            <div class="skill-progress"><div class="skill-fill"></div></div>
+                        </div>
+                        <div class="skill-bar" data-skill="Node.js" data-level="85">
+                            <div class="skill-info"><span>Node.js</span><span class="skill-percent">85%</span></div>
+                            <div class="skill-progress"><div class="skill-fill"></div></div>
+                        </div>
+                        <div class="skill-bar" data-skill="PostgreSQL" data-level="88">
+                            <div class="skill-info"><span>PostgreSQL / SQL</span><span class="skill-percent">88%</span></div>
+                            <div class="skill-progress"><div class="skill-fill"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <div class="skill-icon"><i class="fas fa-laptop-code"></i></div>
+                        <h3>Frontend Development</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-bar" data-skill="React" data-level="90">
+                            <div class="skill-info"><span>React / Next.js</span><span class="skill-percent">90%</span></div>
+                            <div class="skill-progress"><div class="skill-fill"></div></div>
+                        </div>
+                        <div class="skill-bar" data-skill="TypeScript" data-level="88">
+                            <div class="skill-info"><span>TypeScript</span><span class="skill-percent">88%</span></div>
+                            <div class="skill-progress"><div class="skill-fill"></div></div>
+                        </div>
+                        <div class="skill-bar" data-skill="HTML" data-level="95">
+                            <div class="skill-info"><span>HTML5 / CSS3</span><span class="skill-percent">95%</span></div>
+                            <div class="skill-progress"><div class="skill-fill"></div></div>
+                        </div>
+                        <div class="skill-bar" data-skill="Tailwind" data-level="92">
+                            <div class="skill-info"><span>Tailwind CSS</span><span class="skill-percent">92%</span></div>
+                            <div class="skill-progress"><div class="skill-fill"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-header">
+                        <div class="skill-icon"><i class="fas fa-brain"></i></div>
+                        <h3>AI / ML & Cloud</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-bar" data-skill="LLMs" data-level="85">
+                            <div class="skill-info"><span>LLMs / OpenAI / Groq</span><span class="skill-percent">85%</span></div>
+                            <div class="skill-progress"><div class="skill-fill"></div></div>
+                        </div>
+                        <div class="skill-bar" data-skill="Docker" data-level="82">
+                            <div class="skill-info"><span>Docker / Kubernetes</span><span class="skill-percent">82%</span></div>
+                            <div class="skill-progress"><div class="skill-fill"></div></div>
+                        </div>
+                        <div class="skill-bar" data-skill="AWS" data-level="80">
+                            <div class="skill-info"><span>AWS / Cloud Services</span><span class="skill-percent">80%</span></div>
+                            <div class="skill-progress"><div class="skill-fill"></div></div>
+                        </div>
+                        <div class="skill-bar" data-skill="Git" data-level="92">
+                            <div class="skill-info"><span>Git / CI/CD</span><span class="skill-percent">92%</span></div>
+                            <div class="skill-progress"><div class="skill-fill"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Featured Work</span>
+                <h2 class="section-title">Selected <span class="gradient-text">Projects</span></h2>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card featured">
+                    <div class="project-image">
+                        <div class="project-icon"><i class="fas fa-robot"></i></div>
+                        <div class="project-overlay">
+                            <a href="https://github.com" target="_blank" class="project-link" title="View Code">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="#" class="project-link" title="Live Demo">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">FastAPI</span>
+                            <span class="tag">LLMs</span>
+                        </div>
+                        <h3 class="project-title">AI ChatBot Platform</h3>
+                        <p class="project-desc">
+                            A production-ready AI chat platform powered by multiple LLM providers (Groq, OpenAI, Ollama).
+                            Features real-time streaming, conversation history, and a clean Streamlit interface.
+                        </p>
+                        <div class="project-stats">
+                            <span><i class="fas fa-star"></i> Production</span>
+                            <span><i class="fas fa-server"></i> Scalable</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-icon"><i class="fas fa-chart-line"></i></div>
+                        <div class="project-overlay">
+                            <a href="https://github.com" target="_blank" class="project-link" title="View Code">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">PostgreSQL</span>
+                        </div>
+                        <h3 class="project-title">Analytics Dashboard</h3>
+                        <p class="project-desc">
+                            Real-time data visualization dashboard with interactive charts,
+                            filtering, and export capabilities for enterprise clients.
+                        </p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-icon"><i class="fas fa-cloud"></i></div>
+                        <div class="project-overlay">
+                            <a href="https://github.com" target="_blank" class="project-link" title="View Code">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">Go</span>
+                            <span class="tag">gRPC</span>
+                            <span class="tag">Docker</span>
+                        </div>
+                        <h3 class="project-title">Microservices Platform</h3>
+                        <p class="project-desc">
+                            A distributed microservices architecture built with Go, featuring
+                            service discovery, load balancing, and Kubernetes orchestration.
+                        </p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-icon"><i class="fas fa-mobile-alt"></i></div>
+                        <div class="project-overlay">
+                            <a href="https://github.com" target="_blank" class="project-link" title="View Code">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">React Native</span>
+                            <span class="tag">TypeScript</span>
+                            <span class="tag">Firebase</span>
+                        </div>
+                        <h3 class="project-title">Mobile App Suite</h3>
+                        <p class="project-desc">
+                            Cross-platform mobile application with offline-first architecture,
+                            push notifications, and seamless real-time synchronization.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="section-header">
+                        <span class="section-tag">Get In Touch</span>
+                        <h2 class="section-title">Let's Build<br><span class="gradient-text">Something Great</span></h2>
+                    </div>
+                    <p class="contact-desc">
+                        I am always open to discussing new projects, creative ideas,
+                        or opportunities to be part of your vision.
+                    </p>
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="contact-detail">
+                                <span class="contact-label">Email</span>
+                                <a href="mailto:hello@mishal.dev">hello@mishal.dev</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div class="contact-detail">
+                                <span class="contact-label">Location</span>
+                                <span>Remote / Worldwide</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                            <div class="contact-detail">
+                                <span class="contact-label">Availability</span>
+                                <span>Open for full-time & contracts</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com" target="_blank" class="social-link" title="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" class="social-link" title="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://twitter.com" target="_blank" class="social-link" title="Twitter">
+                            <i class="fab fa-x-twitter"></i>
+                        </a>
+                        <a href="mailto:hello@mishal.dev" class="social-link" title="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                            <label for="name">Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                            <label for="email">Email</label>
+                        </div>
+                        <div class="form-group">
+                            <select id="subject" name="subject">
+                                <option value="">Select a topic</option>
+                                <option value="project">Project Inquiries</option>
+                                <option value="job">Job Opportunity</option>
+                                <option value="collab">Collaboration</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <label for="subject">Subject</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+                            <label for="message">Message</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="brand-symbol">&lt;/&gt;</span>
+                    <p>Crafting digital experiences with passion and precision.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#expertise">Expertise</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Mishal. Built with passion.</p>
+                <span class="footer-craft">&lt;/&gt; with <i class="fas fa-heart"></i></span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
